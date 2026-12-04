@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LE NOMADE — Restaurant jardin, Zone du Bois, Ouagadougou</title>
+<meta name="description" content="Le Nomade, restaurant au jardin à Ouagadougou, Zone du Bois : cuisine française, marocaine et italienne, tajines, couscous, pizzas au feu de bois. Réservation par WhatsApp.">
+<meta property="og:title" content="LE NOMADE — Restaurant jardin à Ouagadougou">
+<meta property="og:description" content="Cuisine française, marocaine et italienne dans un jardin, Zone du Bois. Réservation directe sur WhatsApp, sans commission.">
+<meta property="og:image" content="https://oueddev.github.io/le-nomade/img/1.jpg">
+<meta property="og:type" content="restaurant.restaurant">
+<link rel="canonical" href="https://oueddev.github.io/le-nomade/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#C98342">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+--ivoire:#FFFAF3;--sable1:#FDF1E1;--sable2:#F8E4CB;--sable3:#F0D2AE;
+--argile:#E3B582;--cuivre:#C98342;--cuivre2:#A9631F;--brun:#7A4517;--brun2:#5A3211;
+--txt:#43280F;--doux:#7C5730;
+--serif:'Fraunces',Georgia,serif;--sans:'Jost','Helvetica Neue',Arial,sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--txt);background:var(--ivoire);line-height:1.6;overflow-x:hidden;
+animation:derive 46s ease-in-out infinite alternate}
+@keyframes derive{0%{background-color:#FFFAF3}50%{background-color:#FDF0DF}100%{background-color:#FFF7EC}}
+img{display:block;width:100%;height:100%;object-fit:cover}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+h1,h2,h3,.serif{font-family:var(--serif);font-weight:600;letter-spacing:-.01em;line-height:1.08}
+h1{font-size:clamp(42px,7vw,86px)}
+h2{font-size:clamp(30px,4.2vw,52px)}
+h3{font-size:22px}
+.eyebrow{font-size:12px;letter-spacing:.32em;text-transform:uppercase;color:var(--cuivre2);font-weight:600}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 26px;border-radius:999px;font-weight:600;font-size:15px;
+background:var(--cuivre);color:#fff;border:1px solid var(--cuivre);transition:.35s;cursor:pointer}
+.btn:hover{background:var(--cuivre2);border-color:var(--cuivre2);transform:translateY(-2px)}
+.btn.ghost{background:transparent;color:var(--brun);border-color:var(--argile)}
+.btn.ghost:hover{background:var(--sable2);color:var(--brun2)}
+header{position:sticky;top:0;z-index:60;background:rgba(255,250,243,.9);backdrop-filter:blur(14px);border-bottom:1px solid var(--sable2)}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+.logo{display:flex;align-items:center;gap:11px}
+.logo svg{width:38px;height:38px}
+.logo b{font-family:var(--serif);font-size:21px;letter-spacing:.02em}
+.logo span{display:block;font-size:9.5px;letter-spacing:.3em;text-transform:uppercase;color:var(--cuivre2)}
+.nav ul{display:flex;gap:26px;list-style:none;font-size:14.5px;font-weight:500}
+.nav ul a{padding-bottom:3px;border-bottom:1px solid transparent;transition:.3s}
+.nav ul a:hover{border-color:var(--cuivre);color:var(--cuivre2)}
+.hero{position:relative;min-height:88vh;display:flex;align-items:flex-end;overflow:hidden}
+.hero .bg{position:absolute;inset:0}
+.hero .bg::after{content:'';position:absolute;inset:0;background:linear-gradient(to top,rgba(90,50,17,.82),rgba(90,50,17,.15) 55%,rgba(90,50,17,.05))}
+.hero .in{position:relative;padding:0 0 60px;color:#FFF6EA;width:100%}
+.hero h1{max-width:14ch;margin:18px 0 20px;text-shadow:0 2px 30px rgba(60,30,5,.35)}
+.hero p{max-width:52ch;font-size:17px;color:#F7E5D0}
+.hero .tasks{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.hero .tasks a{background:rgba(255,250,243,.94);color:var(--brun2);border:1px solid rgba(255,250,243,.5);padding:13px 22px;border-radius:999px;font-weight:600;font-size:14px;transition:.3s;display:flex;gap:9px;align-items:center}
+.hero .tasks a:hover{background:var(--cuivre);color:#fff;border-color:var(--cuivre)}
+.band{background:var(--sable2);border-top:1px solid var(--sable3);border-bottom:1px solid var(--sable3);overflow:hidden;padding:15px 0}
+.band .track{display:flex;gap:44px;white-space:nowrap;animation:glisse 34s linear infinite;font-family:var(--serif);font-size:17px;color:var(--brun)}
+.band .track span{opacity:.75}
+@keyframes glisse{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+section{padding:84px 0}
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.split .ph{height:520px;border-radius:6px;overflow:hidden;position:relative}
+.split .ph img{transition:transform 1.2s}
+.split .ph:hover img{transform:scale(1.04)}
+.split p{margin-top:18px;color:var(--doux);font-size:16.5px}
+.stats{display:flex;gap:34px;margin-top:30px;flex-wrap:wrap}
+.stats b{display:block;font-family:var(--serif);font-size:34px;color:var(--cuivre2)}
+.stats small{font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--doux)}
+.mosaique{display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:190px;gap:10px;margin-top:38px}
+.mosaique figure{overflow:hidden;position:relative;border-radius:4px}
+.mosaique figure img{transition:transform 1.1s ease}
+.mosaique figure:hover img{transform:scale(1.06)}
+.mosaique figcaption{position:absolute;left:0;right:0;bottom:0;padding:16px;color:#FFF6EA;font-size:13px;letter-spacing:.14em;text-transform:uppercase;background:linear-gradient(to top,rgba(70,38,10,.72),transparent)}
+.m1{grid-column:span 3;grid-row:span 2}.m2{grid-column:span 3}.m3{grid-column:span 3}
+.m4{grid-column:span 2}.m5{grid-column:span 2}.m6{grid-column:span 2}
+.m7{grid-column:span 4}.m8{grid-column:span 2}
+.carte{background:linear-gradient(180deg,#FFF8EE,#FBEBDA)}
+.tabs{display:flex;gap:10px;flex-wrap:wrap;margin:30px 0 28px}
+.tab{padding:11px 20px;border-radius:999px;border:1px solid var(--argile);background:#FFFDF9;font-size:14px;font-weight:600;color:var(--brun);cursor:pointer;transition:.3s}
+.tab.on{background:var(--cuivre);border-color:var(--cuivre);color:#fff}
+.plats{display:grid;grid-template-columns:1fr 1fr;gap:6px 48px}
+.plat{padding:15px 0;border-bottom:1px dashed var(--sable3)}
+.plat h4{font-family:var(--serif);font-size:17.5px;font-weight:600;display:flex;justify-content:space-between;gap:14px}
+.plat h4 em{font-style:normal;font-size:12px;color:var(--cuivre2);white-space:nowrap;letter-spacing:.06em}
+.plat p{font-size:13.5px;color:var(--doux);margin-top:4px}
+.note{margin-top:26px;font-size:13.5px;color:var(--doux);font-style:italic}
+.spots{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:36px}
+.spots figure{position:relative;height:320px;overflow:hidden;border-radius:5px}
+.spots figcaption{position:absolute;bottom:0;left:0;right:0;padding:14px;font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;color:#FFF6EA;background:linear-gradient(to top,rgba(70,38,10,.75),transparent)}
+.kf img{animation:ken 18s ease-in-out infinite alternate}
+.kf:nth-child(2) img{animation-delay:-4s}.kf:nth-child(3) img{animation-delay:-8s}.kf:nth-child(4) img{animation-delay:-12s}
+@keyframes ken{from{transform:scale(1) translate(0,0)}to{transform:scale(1.12) translate(-2%,-1%)}}
+@media(max-width:900px){.spots{grid-template-columns:1fr 1fr}.spots figure{height:200px}}
+.avis{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:36px}
+.avis article{background:#FFFDF8;border:1px solid var(--sable2);border-radius:6px;padding:26px}
+.avis .stars{color:var(--cuivre);letter-spacing:3px;font-size:14px}
+.avis p{font-size:14.5px;color:var(--doux);margin-top:12px}
+.avis b{display:block;margin-top:16px;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--brun)}
+.infos{display:grid;grid-template-columns:1fr 1fr;gap:46px;align-items:start}
+table{width:100%;border-collapse:collapse;font-size:15px}
+td{padding:11px 0;border-bottom:1px solid var(--sable2)}
+td:last-child{text-align:right;color:var(--doux)}
+.form{background:#FFFDF8;border:1px solid var(--sable2);border-radius:8px;padding:30px}
+.form label{display:block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--cuivre2);margin:16px 0 6px}
+.form input,.form select,.form textarea{width:100%;padding:12px 14px;border:1px solid var(--sable3);border-radius:5px;background:#FFFCF7;font-family:var(--sans);font-size:15px;color:var(--txt)}
+.form input:focus,.form textarea:focus{outline:2px solid var(--argile);outline-offset:1px}
+.form .btn{margin-top:22px;width:100%;justify-content:center}
+footer{background:var(--sable2);border-top:1px solid var(--sable3);padding:52px 0 30px}
+.fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:36px}
+footer h5{font-family:var(--serif);font-size:19px;margin-bottom:12px}
+footer p,footer a{font-size:14px;color:var(--doux)}
+footer a:hover{color:var(--cuivre2)}
+.legal{margin-top:34px;padding-top:20px;border-top:1px solid var(--sable3);font-size:12.5px;color:var(--doux);display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.mob{display:none}
+@media(max-width:900px){
+.nav ul{display:none}.split,.infos,.avis,.plats,.spots{grid-template-columns:1fr}
+.split .ph{height:330px}.mosaique{grid-template-columns:repeat(2,1fr);grid-auto-rows:150px}
+.m1,.m2,.m3,.m4,.m5,.m6,.m7,.m8{grid-column:span 1;grid-row:span 1}
+.m1{grid-column:span 2}
+section{padding:60px 0}
+.mob{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:70;background:#FFFCF6;border-top:1px solid var(--sable3);padding:9px}
+.mob a{flex:1;text-align:center;font-size:12.5px;font-weight:600;padding:10px 4px;border-radius:6px;color:var(--brun)}
+.mob a.p{background:var(--cuivre);color:#fff}
+body{padding-bottom:62px}
+}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="wrap nav">
+  <div class="logo">
+   <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="23" fill="#F8E4CB"/><path d="M24 9c3.2 5.6 4.6 9.8 4.6 13.2 0 3.4-1.5 6.2-4.6 8.4-3.1-2.2-4.6-5-4.6-8.4C19.4 18.8 20.8 14.6 24 9Z" fill="#C98342"/><path d="M24 33c4.4 0 8 3 8 6.6H16c0-3.6 3.6-6.6 8-6.6Z" fill="#A9631F"/></svg>
+   <div><b>Le Nomade</b><span>Restaurant jardin</span></div>
+  </div>
+  <ul>
+   <li><a href="#maison">La maison</a></li>
+   <li><a href="#carte">La carte</a></li>
+   <li><a href="#galerie">Le lieu</a></li>
+   <li><a href="#infos">Infos</a></li>
+  </ul>
+  <a class="btn" href="https://wa.me/22674012374?text=Bonjour%2C%20je%20souhaite%20r%C3%A9server%20une%20table%20au%20Nomade.%20Date%2C%20heure%20et%20nombre%20de%20personnes%20%3A" target="_blank" rel="noopener">Réserver</a>
+ </div>
+</header>
+
+<section class="hero" style="padding:0">
+ <div class="bg"><img src="img/1.jpg" alt="Terrasse jardin du restaurant Le Nomade à Ouagadougou" fetchpriority="high"></div>
+ <div class="wrap in">
+  <span class="eyebrow" style="color:#F3C98F">Zone du Bois · Ouagadougou</span>
+  <h1>Un jardin, trois cuisines</h1>
+  <p>Française, marocaine, italienne. Tajines et couscous mijotés, pizzas au feu de bois, poissons du jour. À l'ombre des manguiers, rue Gandaogo.</p>
+  <div class="tasks">
+   <a href="tel:+22674012374">📞 Appeler</a>
+   <a href="https://wa.me/22674012374?text=Bonjour%2C%20je%20souhaite%20r%C3%A9server%20une%20table%20au%20Nomade.%20Date%2C%20heure%20et%20nombre%20de%20personnes%20%3A" target="_blank" rel="noopener">💬 Réserver sur WhatsApp</a>
+   <a href="https://maps.google.com/?q=Le+Nomade+114+rue+Gandaogo+Zone+du+Bois+Ouagadougou" target="_blank" rel="noopener">📍 Itinéraire</a>
+  </div>
+ </div>
+</section>
+
+<div class="band"><div class="track">
+ <span>Ouvert 7j/7 · 12h – 23h</span><span>·</span><span>Jardin ombragé</span><span>·</span><span>Pizzas au feu de bois</span><span>·</span><span>Tajines & couscous</span><span>·</span><span>Groupes et familles</span><span>·</span>
+ <span>Ouvert 7j/7 · 12h – 23h</span><span>·</span><span>Jardin ombragé</span><span>·</span><span>Pizzas au feu de bois</span><span>·</span><span>Tajines & couscous</span><span>·</span><span>Groupes et familles</span><span>·</span>
+</div></div>
+
+<section id="maison">
+ <div class="wrap split">
+  <div class="ph"><img src="img/2.jpg" alt="Tables dressées sous les lampions, le soir" loading="lazy"></div>
+  <div>
+   <span class="eyebrow">La maison</span>
+   <h2 style="margin-top:14px">Une adresse discrète,<br>un jardin qui change tout</h2>
+   <p>Au 114 rue Gandaogo, derrière un mur de la Zone du Bois, on pousse une porte et la ville s'arrête. Sable ratissé, manguiers, bougainvilliers, petites tables espacées : le cadre fait déjà la moitié du repas.</p>
+   <p>La carte, elle, voyage. Un couscous roulé à la main, un tajine qui mijote, une pizza sortie du four, un capitaine grillé le jour même. La maison reçoit familles, collègues et habitués du soir, et sert aussi à emporter.</p>
+   <div class="stats">
+    <div><b>4,1</b><small>254 avis Google</small></div>
+    <div><b>3</b><small>cuisines à la carte</small></div>
+    <div><b>7j/7</b><small>midi et soir</small></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="galerie" style="padding-top:0">
+ <div class="wrap">
+  <span class="eyebrow">Le lieu</span>
+  <h2 style="margin-top:12px">Ce qu'on voit en arrivant</h2>
+  <div class="mosaique">
+   <figure class="m1"><img src="img/1.jpg" alt="Le jardin en fin de journée" loading="lazy"><figcaption>Le jardin, 18 h</figcaption></figure>
+   <figure class="m2"><img src="img/3.jpg" alt="Le bar et ses bouteilles" loading="lazy"><figcaption>Le bar</figcaption></figure>
+   <figure class="m3"><img src="img/4.jpg" alt="Tajine d'agneau aux pruneaux" loading="lazy"><figcaption>Tajine d'agneau</figcaption></figure>
+   <figure class="m4"><img src="img/5.jpg" alt="Pizza sortie du four" loading="lazy"><figcaption>Pizza au feu de bois</figcaption></figure>
+   <figure class="m5"><img src="img/6.jpg" alt="Filet de dromadaire" loading="lazy"><figcaption>Dromadaire</figcaption></figure>
+   <figure class="m6"><img src="img/7.jpg" alt="Capitaine grillé" loading="lazy"><figcaption>Poisson du jour</figcaption></figure>
+   <figure class="m7"><img src="img/8.jpg" alt="Planche de tapas à partager" loading="lazy"><figcaption>Tapas à partager</figcaption></figure>
+   <figure class="m8"><img src="img/2.jpg" alt="Dîner sous les lampions" loading="lazy"><figcaption>Le soir</figcaption></figure>
+  </div>
+ </div>
+</section>
+
+<section class="carte" id="carte">
+ <div class="wrap">
+  <span class="eyebrow">La carte</span>
+  <h2 style="margin-top:12px">45 plats, du marché au feu de bois</h2>
+  <div class="tabs"><button class="tab on" data-t="Entrées">Entrées</button><button class="tab" data-t="Tajines & couscous">Tajines & couscous</button><button class="tab" data-t="Grillades">Grillades</button><button class="tab" data-t="Pizzas & pâtes">Pizzas & pâtes</button><button class="tab" data-t="Poissons">Poissons</button><button class="tab" data-t="Desserts">Desserts</button><button class="tab" data-t="Boissons">Boissons</button></div>
+  <div class="bloc" data-b="Entrées" ><div class="plat"><h4><span>Beef samoussa</span><em>prix sur demande</em></h4><p>Feuilletés croustillants, viande épicée, sauce maison</p></div><div class="plat"><h4><span>Salade papaye, avocat, cacahuète</span><em>prix sur demande</em></h4><p>Fraîcheur sucrée-salée, cacahuètes torréfiées</p></div><div class="plat"><h4><span>Bruschetta à l'italienne</span><em>prix sur demande</em></h4><p>Pain grillé, tomate, basilic, huile d'olive</p></div><div class="plat"><h4><span>Mousseline de capitaine</span><em>prix sur demande</em></h4><p>Velouté de poisson maison, crème légère</p></div><div class="plat"><h4><span>Assiette de tapas à partager</span><em>prix sur demande</em></h4><p>Olives, houmous, légumes marinés, pain</p></div><div class="plat"><h4><span>Crevettes à l'ail</span><em>prix sur demande</em></h4><p>Poêlées au beurre, persil, citron</p></div><div class="plat"><h4><span>Samoussas de légumes</span><em>prix sur demande</em></h4><p>Version végétarienne, sauce yaourt</p></div><div class="plat"><h4><span>Soupe du jour</span><em>prix sur demande</em></h4><p>Préparée chaque matin, selon le marché</p></div></div><div class="bloc" data-b="Tajines & couscous" hidden><div class="plat"><h4><span>Tajine d'agneau aux pruneaux</span><em>prix sur demande</em></h4><p>Agneau fondant, amandes, semoule fine</p></div><div class="plat"><h4><span>Tajine de poulet au citron confit</span><em>prix sur demande</em></h4><p>Olives, coriandre, citron beldi</p></div><div class="plat"><h4><span>Couscous royal</span><em>prix sur demande</em></h4><p>Agneau, poulet, merguez, légumes de saison</p></div><div class="plat"><h4><span>Couscous végétarien</span><em>prix sur demande</em></h4><p>Sept légumes, pois chiches, bouillon parfumé</p></div><div class="plat"><h4><span>Tajine de poisson</span><em>prix sur demande</em></h4><p>Capitaine, tomate, poivrons, cumin</p></div><div class="plat"><h4><span>Couscous poulet</span><em>prix sur demande</em></h4><p>Semoule roulée à la main, bouillon maison</p></div></div><div class="bloc" data-b="Grillades" hidden><div class="plat"><h4><span>Filet de dromadaire</span><em>prix sur demande</em></h4><p>La spécialité de la maison, sauce au choix</p></div><div class="plat"><h4><span>Steak frites</span><em>prix sur demande</em></h4><p>Bœuf grillé, frites maison, beurre maître d'hôtel</p></div><div class="plat"><h4><span>Brochettes de bœuf</span><em>prix sur demande</em></h4><p>Marinade aux épices, oignons grillés</p></div><div class="plat"><h4><span>Poulet yassa</span><em>prix sur demande</em></h4><p>Oignons confits, citron, riz parfumé</p></div><div class="plat"><h4><span>Côtelettes d'agneau</span><em>prix sur demande</em></h4><p>Grillées au feu de bois, herbs fraîches</p></div><div class="plat"><h4><span>Burger végétarien</span><em>prix sur demande</em></h4><p>Galette maison, cheddar, frites</p></div><div class="plat"><h4><span>Entrecôte sauce poivre</span><em>prix sur demande</em></h4><p>Cuisson à la demande, accompagnement au choix</p></div></div><div class="bloc" data-b="Pizzas & pâtes" hidden><div class="plat"><h4><span>Pizza Nomade</span><em>prix sur demande</em></h4><p>La signature : fromages, viande, légumes</p></div><div class="plat"><h4><span>Pizza al chorizo</span><em>prix sur demande</em></h4><p>Chorizo, poivrons, mozzarella</p></div><div class="plat"><h4><span>Pizza alle verdure</span><em>prix sur demande</em></h4><p>Légumes grillés, basilic, huile d'olive</p></div><div class="plat"><h4><span>Pizza margherita</span><em>prix sur demande</em></h4><p>Tomate, mozzarella, basilic frais</p></div><div class="plat"><h4><span>Tagliatelles au saumon</span><em>prix sur demande</em></h4><p>Crème citronnée, aneth</p></div><div class="plat"><h4><span>Pâtes aux fruits de mer</span><em>prix sur demande</em></h4><p>Sauce tomate, ail, persil</p></div><div class="plat"><h4><span>Lasagnes maison</span><em>prix sur demande</em></h4><p>Bolognaise mijotée, béchamel</p></div></div><div class="bloc" data-b="Poissons" hidden><div class="plat"><h4><span>Capitaine grillé</span><em>prix sur demande</em></h4><p>Pêche du jour, beurre citron</p></div><div class="plat"><h4><span>Lotte au beurre citron</span><em>prix sur demande</em></h4><p>Chair ferme, sauce acidulée</p></div><div class="plat"><h4><span>Assiette de la mer</span><em>prix sur demande</em></h4><p>Sélection de poissons et fruits de mer</p></div><div class="plat"><h4><span>Crevettes sautées au gingembre</span><em>prix sur demande</em></h4><p>Riz basmati, légumes croquants</p></div><div class="plat"><h4><span>Tofu aux champignons, riz basmati</span><em>prix sur demande</em></h4><p>Option végétarienne complète</p></div></div><div class="bloc" data-b="Desserts" hidden><div class="plat"><h4><span>Tiramisu maison</span><em>prix sur demande</em></h4><p>Mascarpone, café, cacao</p></div><div class="plat"><h4><span>Salade de fruits frais</span><em>prix sur demande</em></h4><p>Selon le marché du jour</p></div><div class="plat"><h4><span>Pastilla au lait</span><em>prix sur demande</em></h4><p>Amandes, fleur d'oranger, cannelle</p></div><div class="plat"><h4><span>Crème brûlée à la vanille</span><em>prix sur demande</em></h4><p>Caramélisée à la commande</p></div><div class="plat"><h4><span>Café gourmand</span><em>prix sur demande</em></h4><p>Assortiment de mignardises</p></div><div class="plat"><h4><span>Thé à la menthe</span><em>prix sur demande</em></h4><p>Servi au plateau, à la marocaine</p></div></div><div class="bloc" data-b="Boissons" hidden><div class="plat"><h4><span>Jus de bissap maison</span><em>prix sur demande</em></h4><p>Hibiscus, gingembre, menthe</p></div><div class="plat"><h4><span>Jus de gingembre</span><em>prix sur demande</em></h4><p>Frais, légèrement piquant</p></div><div class="plat"><h4><span>Citronnade à la menthe</span><em>prix sur demande</em></h4><p>Pressée du jour</p></div><div class="plat"><h4><span>Bières locales</span><em>prix sur demande</em></h4><p>Bien fraîches</p></div><div class="plat"><h4><span>Vin au verre ou à la bouteille</span><em>prix sur demande</em></h4><p>Sélection France et Maroc</p></div><div class="plat"><h4><span>Café, expresso, thé</span><em>prix sur demande</em></h4><p>Service continu</p></div></div>
+  <p class="note">Les plats varient selon le marché et la saison. Les prix sont donnés au comptoir et sur la carte du jour : nous ne publions aucun tarif que la maison n'a pas confirmé.</p>
+ </div>
+</section>
+
+<section style="padding-top:0">
+ <div class="wrap">
+  <span class="eyebrow">En mouvement</span>
+  <h2 style="margin-top:12px">Trois plans qui résument l'adresse</h2>
+  <div class="spots">
+   <figure class="kf"><img src="img/1.jpg" alt="Le jardin à l'heure dorée" loading="lazy"><figcaption>Le jardin, 18 h</figcaption></figure>
+   <figure class="kf"><img src="img/4.jpg" alt="Tajine servi fumant" loading="lazy"><figcaption>Le tajine, à table</figcaption></figure>
+   <figure class="kf"><img src="img/5.jpg" alt="Pizza sortie du four" loading="lazy"><figcaption>Le four, en fin de soirée</figcaption></figure>
+   <figure class="kf"><img src="img/2.jpg" alt="Dîner sous les lampions" loading="lazy"><figcaption>Les lampions</figcaption></figure>
+  </div>
+ </div>
+</section>
+
+<section style="padding-top:0">
+ <div class="wrap">
+  <span class="eyebrow">Ils en parlent</span>
+  <h2 style="margin-top:12px">Ce que disent les habitués</h2>
+  <div class="avis">
+   <article><div class="stars">★★★★★</div><p>« Un cadre de verdure bienvenu dans la capitale, un coin de sable, et un menu où tout le monde trouve son bonheur. »</p><b>Avis Google</b></article>
+   <article><div class="stars">★★★★★</div><p>« Les meilleures pizzas de Ouaga, un service chaleureux et personnalisé. On revient à chaque passage. »</p><b>Avis Google</b></article>
+   <article><div class="stars">★★★★☆</div><p>« Tajine d'agneau, couscous, thé à la menthe : le Maroc comme à la maison, dans un jardin ombragé. »</p><b>Avis Google</b></article>
+  </div>
+ </div>
+</section>
+
+<section id="infos" style="padding-top:0">
+ <div class="wrap infos">
+  <div>
+   <span class="eyebrow">Infos pratiques</span>
+   <h2 style="margin-top:12px">Venir, réserver</h2>
+   <table>
+    <tr><td>Adresse</td><td>114 rue Gandaogo,<br>Zone du Bois, Ouagadougou</td></tr>
+    <tr><td>Téléphone</td><td><a href="tel:+22674012374">+226 74 01 23 74</a></td></tr>
+    <tr><td>Lundi – jeudi</td><td>12h – 23h</td></tr>
+    <tr><td>Vendredi – samedi</td><td>12h – minuit</td></tr>
+    <tr><td>Dimanche</td><td>12h – 23h</td></tr>
+    <tr><td>Terrasse</td><td>Jardin, places en salle</td></tr>
+    <tr><td>Groupes</td><td>Sur réservation</td></tr>
+    <tr><td>À emporter</td><td>Oui, sur commande</td></tr>
+   </table>
+   <p class="note">Horaires issus de la fiche publique de l'établissement, à confirmer par la maison avant publication.</p>
+  </div>
+  <form class="form" id="resa">
+   <h3>Demander une table</h3>
+   <label for="d">Date</label><input id="d" type="date" required>
+   <label for="h">Heure</label><input id="h" type="time" value="19:30" required>
+   <label for="p">Personnes</label><select id="p"><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>8</option><option>10 et plus</option></select>
+   <label for="n">Votre nom</label><input id="n" type="text" placeholder="Nom et prénom" required>
+   <label for="t">Message (optionnel)</label><textarea id="t" rows="2" placeholder="Anniversaire, terrasse, chaise haute…"></textarea>
+   <button class="btn" type="submit">Envoyer sur WhatsApp</button>
+   <p class="note" style="margin-top:12px">La demande part directement au restaurant. Aucune commission, aucune réservation automatique : la maison confirme.</p>
+  </form>
+ </div>
+</section>
+
+<footer>
+ <div class="wrap">
+  <div class="fgrid">
+   <div>
+    <h5>Le Nomade</h5>
+    <p>Restaurant jardin, cuisine française, marocaine et italienne.<br>114 rue Gandaogo, Zone du Bois, Ouagadougou.</p>
+   </div>
+   <div>
+    <h5>Contact</h5>
+    <p><a href="tel:+22674012374">+226 74 01 23 74</a><br><a href="https://wa.me/22674012374" target="_blank" rel="noopener">WhatsApp</a><br><a href="https://maps.google.com/?q=Le+Nomade+114+rue+Gandaogo+Zone+du+Bois+Ouagadougou" target="_blank" rel="noopener">Itinéraire</a></p>
+   </div>
+   <div>
+    <h5>Horaires</h5>
+    <p>Lundi – jeudi 12h–23h<br>Vendredi – samedi 12h–minuit<br>Dimanche 12h–23h</p>
+   </div>
+  </div>
+  <div class="legal">
+   <span>Maquette préparée par Massoud Ouédraogo, développeur web à Ouagadougou. Site non officiel, en attente de validation par l'établissement.</span>
+   <span>© <span id="an"></span> Le Nomade</span>
+  </div>
+ </div>
+</footer>
+
+<div class="mob">
+ <a href="tel:+22674012374">Appeler</a>
+ <a class="p" href="https://wa.me/22674012374?text=Bonjour%2C%20je%20souhaite%20r%C3%A9server%20une%20table%20au%20Nomade.%20Date%2C%20heure%20et%20nombre%20de%20personnes%20%3A" target="_blank" rel="noopener">Réserver</a>
+ <a href="https://maps.google.com/?q=Le+Nomade+114+rue+Gandaogo+Zone+du+Bois+Ouagadougou" target="_blank" rel="noopener">Itinéraire</a>
+</div>
+
+<script>
+document.getElementById('an').textContent=new Date().getFullYear();
+document.querySelectorAll('.tab').forEach(t=>t.addEventListener('click',()=>{
+ document.querySelectorAll('.tab').forEach(x=>x.classList.remove('on'));
+ t.classList.add('on');
+ document.querySelectorAll('.bloc').forEach(b=>b.hidden=b.dataset.b!==t.dataset.t);
+}));
+document.getElementById('resa').addEventListener('submit',e=>{
+ e.preventDefault();
+ const d=document.getElementById('d').value,h=document.getElementById('h').value,p=document.getElementById('p').value,n=document.getElementById('n').value,t=document.getElementById('t').value;
+ const msg='Bonjour, je souhaite réserver au Nomade.%0A'+encodeURIComponent('Date : '+d+'%0AHeure : '+h+'%0ANombre de personnes : '+p+'%0ANom : '+n+(t?'%0APrécision : '+t:''));
+ window.open('https://wa.me/22674012374?text='+msg,'_blank');
+});
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Restaurant","name":"Le Nomade","servesCuisine":["Française","Marocaine","Italienne"],"priceRange":"$$","telephone":"+22674012374","address":{"@type":"PostalAddress","streetAddress":"114 rue Gandaogo, Zone du Bois","addressLocality":"Ouagadougou","addressCountry":"BF"},"aggregateRating":{"@type":"AggregateRating","ratingValue":"4.1","reviewCount":"254"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Sunday"],"opens":"12:00","closes":"23:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":["Friday","Saturday"],"opens":"12:00","closes":"00:00"}]}
+</script>
+</body></html>

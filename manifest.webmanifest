@@ -1,0 +1,15 @@
+{
+ "name": "Le Nomade — Restaurant jardin",
+ "short_name": "Le Nomade",
+ "start_url": "/le-nomade/",
+ "display": "standalone",
+ "background_color": "#FFFAF3",
+ "theme_color": "#C98342",
+ "icons": [
+  {
+   "src": "img/1.jpg",
+   "sizes": "512x512",
+   "type": "image/jpeg"
+  }
+ ]
+}
